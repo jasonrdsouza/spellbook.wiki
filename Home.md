@@ -1,3 +1,13 @@
+# Import Snippets
+
+- From shell history
+- based on installed homebrew kegs
+- other TIL's that I find useful
+- saved reference docs
+
+# Export script
+Create script to export the snippets, and create a site out of them.
+
 # Snippets to Write Up:
 
 ### UpDwn Hack
@@ -41,5 +51,19 @@ cat tmp | jq ".stack_trace" | xargs printf
 ```
 
 Don't forget to change permissions/ ownership of the mount point depending on who/ what needs to write to it.
+
+
+### Checking network utilization
+
+```
+sudo iftop -B
+```
+
+
+### JQ snippets
+
+```
+jq ".test"
+```
 
 
