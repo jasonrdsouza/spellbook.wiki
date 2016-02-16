@@ -17,3 +17,8 @@ function changeIt() {
 Source: Jen Page
 
 
+### Extract and pretty print stack trace from logback logs
+
+```
+cat tmp | jq ".stack_trace" | xargs printf
+```
