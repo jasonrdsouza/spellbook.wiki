@@ -22,4 +22,7 @@ Create script to export the snippets, and create a site out of them.
 
 # Snippets to Write Up:
 
+### Git code archeology
+Source: http://jfire.io/blog/2012/03/07/code-archaeology-with-git/
+
 
