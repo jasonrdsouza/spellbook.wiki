@@ -4,6 +4,7 @@
 - other TIL's that I find useful
 - saved reference docs
 - current bash/fish functions and aliases?
+- from gists
 
 # Export script
 Create script to export the snippets, and create a site out of them.
