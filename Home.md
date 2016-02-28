@@ -1,7 +1,6 @@
 # Import Snippets
 
 - From shell history
-- based on installed homebrew kegs
 - other TIL's that I find useful
 - saved reference docs
 - current bash/fish functions and aliases?
@@ -13,6 +12,13 @@ Create script to export the snippets, and create a site out of them.
 - JQ
 - Vim
 - htop
+- httpie/ curl/ wget
+- osquery
+- pandoc
+- python one-liners
+- awk
+- sqlite
+- tig
 
 # Snippets to Write Up:
 
