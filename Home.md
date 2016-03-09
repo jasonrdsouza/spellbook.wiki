@@ -19,6 +19,7 @@ Create script to export the snippets, and create a site out of them.
 - awk
 - sqlite
 - tig
+- hub (git)
 
 # Snippets to Write Up:
 
