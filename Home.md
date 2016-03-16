@@ -26,4 +26,8 @@ Create script to export the snippets, and create a site out of them.
 ### Git code archeology
 Source: http://jfire.io/blog/2012/03/07/code-archaeology-with-git/
 
+### Useful command line network monitors
+http://xmodulo.com/useful-command-line-network-monitors-linux.html
+
+
 
